@@ -1,0 +1,16 @@
+.logos.pop,.logos{display:block!important;overflow:hidden;width:calc(1384*var(--u));height:calc(90*var(--u))!important;margin-left:auto!important;margin-right:auto;padding:0!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;width:max-content;height:100%;align-items:center;list-style:none;animation:loop 36s linear infinite}
+.track:has(img:hover){animation-play-state:paused}
+.logos .track img{filter:grayscale(1);opacity:.55!important;transition:filter .25s,opacity .25s!important;cursor:pointer}
+.logos .track img:hover{filter:none;opacity:1!important}
+.track li{flex:none;padding-right:calc(100*var(--u))}
+.logos .track img{position:static;display:block;opacity:1!important;translate:none!important;width:auto!important;height:calc(80*var(--u))}
+.logos .track img.l2,.logos .track img.l4{height:calc(62*var(--u))}
+@keyframes loop{to{transform:translateX(-50%)}}
+@media (max-width:1199px){
+.logos.pop,.logos{width:100%;height:64px!important}
+.track li{padding-right:48px}
+.logos .track img{height:54px}
+.logos .track img.l2,.logos .track img.l4{height:42px}
+}
+@media (prefers-reduced-motion:reduce){.logos.pop,.logos{height:auto!important;-webkit-mask-image:none;mask-image:none}.track{width:auto;flex-wrap:wrap;justify-content:center;gap:16px 0}.track li[aria-hidden]{display:none}}

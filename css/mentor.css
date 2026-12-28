@@ -1,0 +1,27 @@
+#mentor{padding-top:calc(200*var(--u))}
+#mentor h2{font-size:calc(65.8*var(--u));line-height:calc(82*var(--u));margin-top:calc(48*var(--u))}
+.mentor{width:calc(1100*var(--u));margin:calc(56*var(--u)) auto 0;display:grid;grid-template-columns:calc(440*var(--u)) 1fr;gap:calc(72*var(--u));align-items:center}
+.mentor .photo{aspect-ratio:1;background:#FFDD00;overflow:hidden;border:1px solid #000;box-shadow:calc(14*var(--u)) calc(14*var(--u)) 0 #000}
+.mentor .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
+.mentor .photo:hover img{transform:scale(1.04)}
+.mentor h3{font-size:calc(52*var(--u));line-height:calc(62*var(--u))}
+.mentor .role{font-size:calc(24*var(--u));color:#666;margin-top:calc(6*var(--u))}
+.mentor .bio{font-size:calc(28*var(--u));line-height:calc(40*var(--u));margin-top:calc(28*var(--u))}
+.mentor .vision{font-size:calc(28*var(--u));line-height:calc(40*var(--u));font-weight:700;margin-top:calc(24*var(--u));padding-left:calc(22*var(--u));border-left:calc(6*var(--u)) solid #FFDD00}
+.socs{display:flex;flex-wrap:wrap;gap:calc(14*var(--u));margin-top:calc(36*var(--u));list-style:none}
+.soc{display:flex;align-items:center;gap:10px;padding:calc(14*var(--u)) calc(22*var(--u));border:1px solid #000;font-size:calc(22*var(--u));transition:background-color .2s}
+.soc svg{width:calc(26*var(--u));height:calc(26*var(--u))}
+.soc[href]:hover{background:#FFDD00}
+@media (max-width:1199px){
+#mentor{padding:80px 16px 0}
+#mentor h2{font-size:clamp(32px,8.5vw,60px);line-height:1.05;padding:0;margin-top:24px}
+.mentor{width:100%;max-width:640px;margin-top:32px;grid-template-columns:1fr;gap:32px;text-align:center}
+.mentor .photo{width:min(100%,360px);margin:0 auto;box-shadow:8px 8px 0 #000}
+.mentor h3{font-size:30px;line-height:1.2}
+.mentor .role{font-size:15px}
+.mentor .bio{font-size:17px;line-height:1.55;margin-top:14px}
+.mentor .vision{font-size:17px;line-height:1.5;margin-top:18px;padding:16px 0 0;border-left:0;border-top:4px solid #FFDD00}
+.socs{justify-content:center;gap:10px;margin-top:22px}
+.soc{padding:10px 14px;font-size:15px;gap:8px}
+.soc svg{width:18px;height:18px}
+}

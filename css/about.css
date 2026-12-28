@@ -1,0 +1,10 @@
+.label{display:flex;width:max-content;margin:0 auto;align-items:center;gap:calc(11*var(--u));height:calc(53*var(--u));padding:0 calc(23*var(--u));border:1px solid #000;font-size:calc(28*var(--u))}
+.label::before{content:"✦"}
+h2{text-align:center;text-transform:uppercase;letter-spacing:-.035em;font-weight:700;color:#A4A4A4;white-space:nowrap}
+h2 em{font-style:normal;color:#000}
+#about{padding-top:calc(80*var(--u))}
+#about h2{font-size:calc(93.6*var(--u));line-height:calc(90*var(--u));margin-top:calc(52*var(--u))}
+#about p{width:calc(1240*var(--u));margin:calc(46*var(--u)) auto 0;text-align:center;font-size:calc(28*var(--u));line-height:calc(36*var(--u))}
+.from{padding-top:calc(223*var(--u))}
+.logos{display:flex;margin-top:calc(64*var(--u));height:calc(82*var(--u));position:relative;list-style:none}
+.logos img{position:absolute;display:block}
